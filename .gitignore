@@ -1,0 +1,26 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# macOS metadata
+.DS_Store
+
+# Matplotlib/cache noise
+.matplotlib/
+.cache/
+
+# Generated evaluation outputs.
+# Keep this directory local unless you intentionally want to version a report.
+log_parsing_comparison/results/*.csv
+log_parsing_comparison/results/*.json
+log_parsing_comparison/results/*.png
+log_parsing_comparison/results/*.docx
+
+# Downloaded or fallback datasets can be large and are reproducible.
+log_parsing_comparison/datasets/data/
+
